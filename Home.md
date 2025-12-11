@@ -577,10 +577,10 @@ Which resulted into these tiles:<br>
 <img alt="apple_big" src="https://github.com/user-attachments/assets/50030675-dc13-47dc-907d-0bfd5d013f46" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
 <img alt="apple_squished" src="https://github.com/user-attachments/assets/f71ee035-dc36-43c3-a830-6d171f47e95e" /><br>
 <br>
-<img src="for_readme/pear_regular.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
-<img src="for_readme/pear_small.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
-<img src="for_readme/pear_big.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
-<img src="for_readme/pear_squished.png"><br>
+<img alt="pear_regular" src="https://github.com/user-attachments/assets/4885f439-6361-4257-aab8-1049f5fd362e" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="pear_small" src="https://github.com/user-attachments/assets/ce4eeb28-18a4-49e6-8a6e-498bdb20b609" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="pear_big" src="https://github.com/user-attachments/assets/e44d273c-a500-48cf-b3ec-ea0e806c89b2" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="pear_squished" src="https://github.com/user-attachments/assets/6da56221-9dd2-4c31-9dfd-29f2d16d1277" /><br>
 <br>
 
 Hmmm...
@@ -658,10 +658,10 @@ The resulting tiles look like, this, just like before:<br>
 <img alt="apple_big" src="https://github.com/user-attachments/assets/50030675-dc13-47dc-907d-0bfd5d013f46" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
 <img alt="apple_squished" src="https://github.com/user-attachments/assets/f71ee035-dc36-43c3-a830-6d171f47e95e" /> <br>
 <br>
-<img src="for_readme/pear_regular.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
-<img src="for_readme/pear_small.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
-<img src="for_readme/pear_big.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
-<img src="for_readme/pear_squished.png"><br>
+<img alt="pear_regular" src="https://github.com/user-attachments/assets/4885f439-6361-4257-aab8-1049f5fd362e" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="pear_small" src="https://github.com/user-attachments/assets/ce4eeb28-18a4-49e6-8a6e-498bdb20b609" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="pear_big" src="https://github.com/user-attachments/assets/e44d273c-a500-48cf-b3ec-ea0e806c89b2" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="pear_squished" src="https://github.com/user-attachments/assets/6da56221-9dd2-4c31-9dfd-29f2d16d1277" /><br>
 <br>
 
 This is technically excessive for this simple case, and I might rather slightly prefer the previous method when amount of secondary variation is lower then 3 or 4, but if you, for example, have an atlas of block textures, 30 materials 20 patterns each, such thing may become a livesaver... not literally, but you get what I mean.
@@ -866,7 +866,6 @@ So, what I did is that I made a script that will do the slicing and stitching pa
 <br>
 
 #### **TL;DR**: me want not horrid bulk texture modification.
-
 
 
 
