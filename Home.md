@@ -409,7 +409,7 @@ For the second (cutting everything to the end, starting from tile 8), this: <br>
     export: textures/example_sliced/
 
 Result:<br>
-img alt="example_highres.8_to_end_selected_blue_numbered" src="https://github.com/user-attachments/assets/d1b240b1-4096-43b6-b661-8b9dd280a398" /><br>
+<img alt="example_highres.8_to_end_selected_blue_numbered" src="https://github.com/user-attachments/assets/d1b240b1-4096-43b6-b661-8b9dd280a398" /><br>
 
 And for the last, for just cutting it completely, it's just that:
 
@@ -549,7 +549,7 @@ Which produces these tiles, named `apple_regular`, `apple_small`, `apple_big` an
 Now, lets go 1 step up, and have both apples _and_ pears, in the same atlas, and use the same list for variation for them.
 
 The atlas looks like this:<br>
-<img src="for_readme/fruits_highres.png"><br>
+<img alt="fruits_highres" src="https://github.com/user-attachments/assets/c25abcbd-0dd2-4199-a326-7e03c04da228" /><br>
 
 And the config looks like this:<br>
 
@@ -737,7 +737,7 @@ So, lets actually apply it:
 
     export: textures/fruit_slices/
 
-Aaand it works exactly as we wanted!
+Aaand, if we test it, it works exactly as we wanted!
 
 
 But...<br>
