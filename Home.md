@@ -164,7 +164,7 @@ Lets go over some examples to (hopefully) make the concepts explained earlier cl
 Here is an an example atlas ([textures/example.png](textures/example.png)), that we will be using in our little tests to see how to work with Inquilt:
 <br>
 
-<img src="for_readme/example_highres.png" alt="Example atlas made out of numbered tiles.">
+<img alt="example_highres" src="https://github.com/user-attachments/assets/64428520-355d-4f2f-ba8c-78830588619c" />
 <br>
 As you may see, it's a 4x4 atlas of 32x32 tiles, each is numbered and containing it's X (red) and Y (cyan-ish green) coordinates (everything starts from 0 as you may be able to tell).
 <br><br>
@@ -217,7 +217,7 @@ And, to finish it up, we will add the export directory:
     export: textures/example_sliced/
 
 Aaand it's done! possibly the most basic Cut pattern config is done, lets test it out:<br>
-first, lets create a new file in the [cut_configurations](cut_configurations) folder, paste in the contents above. Lets name it, say, `example_config.cut` for guessable reasons _(And remember that the `.cut` file extension is essential for the script to recognise it)_. And now we could run the [script](main.py) <br>
+first, lets create a new file in the cut_configurations (`cut_configurations`) folder, paste in the contents above. Lets name it, say, `example_config.cut` for guessable reasons _(And remember that the `.cut` file extension is essential for the script to recognise it)_. And now we could run the script (`main.py`) <br>
 Then, when we the script is running, lets try and see if our config is even visible or not using
 
     > ls
@@ -235,11 +235,11 @@ You should see it saying that everything ran correctly and the specified texture
 Lets look at the result:
 
 This is what got selected by the script, just like we asked it to:<br>
-<img src="for_readme/example_highres.5_selected.png"><br>
+<img alt="example_highres.5_selected" src="https://github.com/user-attachments/assets/8b2589d8-4102-4851-a46b-d512175b0a8d" /><br>
 (which I marked as still bright, and the rest is dulled down; this is obviously done just for the visualization purposes)
 
 And the result tile<br>
-<img src="for_readme/example_highres.5_cut_out.png"><br>
+<img alt="example_highres.5_cut_out" src="https://github.com/user-attachments/assets/eec236f5-3b1a-4c1d-a3f7-203bcac10232" /><br>
 Was saved as `textures/example_sliced/example_tile0.png`, just as we specified!<br>
 As you may also notice it has "0" at the end of it's filename.<br>
 It's because this script was designed with the aim to cut out textures in bulk, so it by default numbers all of them, even if they are just single tiles.<br>
@@ -288,15 +288,15 @@ Lets test it out, by using all the same command as before:
     cut example_config
 
 Now, this is what got selected by the script, again, just like we asked it to:<br>
-<img src="for_readme/example_highres.5_to_10_selected.png"><br>
+<img alt="example_highres.5_to_10_selected" src="https://github.com/user-attachments/assets/10cd1e35-30e9-4817-85f8-2fc35f95fa99" /><br>
 
 And the result tiles are<br>
-<img src="for_readme/example_highres.5_cut_out.png">
-<img src="for_readme/example_highres.6_cut_out.png">
-<img src="for_readme/example_highres.7_cut_out.png">
-<img src="for_readme/example_highres.8_cut_out.png">
-<img src="for_readme/example_highres.9_cut_out.png">
-<img src="for_readme/example_highres.10_cut_out.png">
+<img alt="example_highres.5_cut_out" src="https://github.com/user-attachments/assets/eec236f5-3b1a-4c1d-a3f7-203bcac10232" />
+<img alt="example_highres.6_cut_out" src="https://github.com/user-attachments/assets/3e5a9600-b443-434d-99b4-79b5c389e72e" />
+<img alt="example_highres.7_cut_out" src="https://github.com/user-attachments/assets/5861b35c-891c-4c3f-8885-5978bfb2c2d0" />
+<img alt="example_highres.8_cut_out" src="https://github.com/user-attachments/assets/b1a2a9ef-0346-41a0-9d15-549584c9aff5" />
+<img alt="example_highres.9_cut_out" src="https://github.com/user-attachments/assets/47be3cbc-f0b5-456d-9431-39019ac2777c" />
+<img alt="example_highres.10_cut_out" src="https://github.com/user-attachments/assets/c1e59046-bd76-49f7-8a6d-a95d248ae470" />
 <br>
 which are named as `example_tile0`, `example_tile1`, `example_tile2`, `example_tile3`, `example_tile4`, `example_tile5`, respectfully. <br>
 Again, since the numbering starts at 0.
@@ -319,14 +319,14 @@ And this is what got selected now after we used it: <br>
 <img src="for_readme/example_highres.5_to_10_selected_restricted.png"><br>
 
 And the result tiles are now just<br>
-<img src="for_readme/example_highres.5_cut_out.png">
-<img src="for_readme/example_highres.6_cut_out.png">
-<img src="for_readme/example_highres.9_cut_out.png">
-<img src="for_readme/example_highres.10_cut_out.png">
+<img alt="example_highres.5_cut_out" src="https://github.com/user-attachments/assets/eec236f5-3b1a-4c1d-a3f7-203bcac10232" />
+<img alt="example_highres.6_cut_out" src="https://github.com/user-attachments/assets/3e5a9600-b443-434d-99b4-79b5c389e72e" />
+<img alt="example_highres.9_cut_out" src="https://github.com/user-attachments/assets/47be3cbc-f0b5-456d-9431-39019ac2777c" />
+<img alt="example_highres.10_cut_out" src="https://github.com/user-attachments/assets/c1e59046-bd76-49f7-8a6d-a95d248ae470" />
 <br>
 
 For our convenience reasons, lets number the tiles in the top right corner in blue on an atlas to see the order better, you will later see why it will be so useful:<br>
-<img src="for_readme/example_highres.5_to_10_selected_restricted_horizontal_blue_numbered.png"><br>
+<img alt="example_highres.5_to_10_selected_restricted_horizontal_blue_numbered" src="https://github.com/user-attachments/assets/879fc329-a1a0-4544-8e2d-593ec568e51c" />><br>
 
 
 Hmmm, but what if we want, for example, select tiles from 5 to 10 without being restricted to a box, and go not through the whole row first, before moving onto the next one (like we were doing before), but rather go through the whole collumn and go to the next one? Basically walk through the tiles _vertically_, not horizontally.<br>
@@ -345,7 +345,7 @@ For this case, we have a `--vertical` flag (or just `-v` for short):<br>
     export: textures/example_sliced/
 
 And now, as ou may see, this is what got selected now:<br>
-<img src="for_readme/example_highres.5_to_10_selected_vertical_blue_numbered.png"><br>
+<img alt="example_highres.5_to_10_selected_vertical_blue_numbered" src="https://github.com/user-attachments/assets/6d41775d-d19d-47ac-8164-58535974df86" /><br>
 
 Okay, and now lets try to _combine_ both vertical and restricted modes together for fun, and use the short forms of flags:
 
@@ -359,7 +359,7 @@ Okay, and now lets try to _combine_ both vertical and restricted modes together 
     export: textures/example_sliced/
 
 Which results into:<br>
-<img src="for_readme/example_highres.5_to_10_selected_restricted_vertical_blue_numbered.png"><br>
+<img alt="example_highres.5_to_10_selected_restricted_vertical_blue_numbered" src="https://github.com/user-attachments/assets/73182786-ef24-413a-9836-facc30078f74" /><br>
 
 I am skipping over what the result tiles look like and their names as you probably may guess it yourself by now _(unless you just randomly decided to jump at this exact like without reading any of the other examples)_
 
@@ -376,7 +376,7 @@ Of course we can!
     export: textures/example_sliced/
 
 And, yet again, when we slice the atlas using our config we get this:<br>
-<img src="for_readme/example_highres.0_to_3_and_8_to_11_selected_blue_numbered.png"><br>
+<img alt="example_highres.0_to_3_and_8_to_11_selected_blue_numbered" src="https://github.com/user-attachments/assets/0df1d0f6-10f2-4dca-9c86-d72194250d02" /><br>
 
 But, what if you want to, for example, slice everything until a certain tile, without having to specify a certain start? Just, everything there is until, lets say, tile 7.<br>
 Or, even more usefully, everything from tile 8, up to the last tile? without having to explicitly the end...<br>
@@ -395,7 +395,7 @@ For the first case (cutting everything up until tile 7), we can do this: <br>
     export: textures/example_sliced/
 
 Result:<br>
-<img src="for_readme/example_highres.start_to_7_selected_blue_numbered.png"><br>
+<img alt="example_highres.start_to_7_selected_blue_numbered" src="https://github.com/user-attachments/assets/eeb7d60d-3777-47a3-9029-fe1655d6eb27" /><br>
 
 For the second (cutting everything to the end, starting from tile 8), this: <br>
 
@@ -409,7 +409,7 @@ For the second (cutting everything to the end, starting from tile 8), this: <br>
     export: textures/example_sliced/
 
 Result:<br>
-<img src="for_readme/example_highres.start_to_7_selected_blue_numbered.png"><br>
+img alt="example_highres.8_to_end_selected_blue_numbered" src="https://github.com/user-attachments/assets/d1b240b1-4096-43b6-b661-8b9dd280a398" /><br>
 
 And for the last, for just cutting it completely, it's just that:
 
@@ -423,7 +423,7 @@ And for the last, for just cutting it completely, it's just that:
     export: textures/example_sliced/
 
 Result:<br>
-<img src="for_readme/example_highres.start_to_end_selected_blue_numbered.png"><br>
+<img alt="example_highres.start_to_end_selected_blue_numbered" src="https://github.com/user-attachments/assets/432ff589-86e2-4ccf-9924-784a9d848e14" /><br>
 
 
 If I'm completely honest I am getting tired of making these examples.<br>
@@ -431,7 +431,7 @@ Anyways, great! You now know how to slice a primitive atlas!<br>
 But, what if you have differently sized tiles on the same exact atlas?
 
 What if, for example, you had this:<br>
-<img src="for_readme/second_example_highres.png"><br>
+<img alt="second_example_highres" src="https://github.com/user-attachments/assets/e428e87f-053e-45ab-a2e1-a1202f25ce4f" />><br>
 
 As you may see, we have the 32x32 tiles, some 64x32 ones, as well as 32x64 ones, and even a single, big and juicy, 64x64 tile.<br>
 To deal with that, we can use multiple regions with differently sized tiles:
@@ -452,10 +452,10 @@ Notice how we specified the coordinates of the top left corner, since that is th
 Also, again, the `tile_size` variable is used to calculate final coordinates for _all_ tiles regardless of the tile size of a region, the tile size of a region is only used to know how big of an area to cut out.
 
 So lets try and look at our perfectly and flawlessly cut out tiles:<br>
-<img src="for_readme/second_example_highres.8_cut_out.png"><br>
-<img src="for_readme/second_example_highres.7_cut_out.png"><br>
-<img src="for_readme/second_example_highres.2_cut_out.png">
-<img src="for_readme/second_example_highres.3_cut_out.png">
+<img alt="second_example_highres.8_cut_out" src="https://github.com/user-attachments/assets/22ab39b3-8de6-47cb-a505-a998014d9f60" /><br>
+<img alt="second_example_highres.7_cut_out" src="https://github.com/user-attachments/assets/be42e022-1a26-4cfa-9156-6f8990242fd6" /><br>
+<img alt="second_example_highres.2_cut_out" src="https://github.com/user-attachments/assets/700cdccc-8c29-45e0-8e20-e1d71ac2907a" />
+<img alt="second_example_highres.3_cut_out" src="https://github.com/user-attachments/assets/6a15e3fa-1aaa-425e-9897-b890d85a692e" />
 <br>
 
 ...Wait a second-<br>
@@ -481,15 +481,16 @@ For that, there is always a "start index" property of a region, a single integer
     export: textures/second_example_sliced/
 
 And, lets look at the results:<br>
-<img src="for_readme/second_example_highres.0_cut_out.png">
-<img src="for_readme/second_example_highres.1_cut_out.png">
-<img src="for_readme/second_example_highres.2_cut_out.png">
-<img src="for_readme/second_example_highres.3_cut_out.png"><br>
-<img src="for_readme/second_example_highres.4_cut_out.png">
-<img src="for_readme/second_example_highres.5_cut_out.png"><br>
-<img src="for_readme/second_example_highres.6_cut_out.png">
-<img src="for_readme/second_example_highres.7_cut_out.png"><br>
-<img src="for_readme/second_example_highres.8_cut_out.png">
+<img alt="second_example_highres.0_cut_out" src="https://github.com/user-attachments/assets/c770e1ec-c745-4dc8-acf2-30f8832d8dfa" />
+<img alt="second_example_highres.1_cut_out" src="https://github.com/user-attachments/assets/4696ca02-1a59-4b6d-8fb3-f5d11fc14104" />
+<img alt="second_example_highres.2_cut_out" src="https://github.com/user-attachments/assets/700cdccc-8c29-45e0-8e20-e1d71ac2907a" />
+<img alt="second_example_highres.3_cut_out" src="https://github.com/user-attachments/assets/6a15e3fa-1aaa-425e-9897-b890d85a692e" /><br>
+<img alt="second_example_highres.4_cut_out" src="https://github.com/user-attachments/assets/fa8bc3ec-1dbd-4094-a6a1-cc3f3c83a3e7" />
+<img alt="second_example_highres.5_cut_out" src="https://github.com/user-attachments/assets/c78ece2f-bfd6-4d24-a1bc-616d59fa665f" /><br>
+<img alt="second_example_highres.6_cut_out" src="https://github.com/user-attachments/assets/d598a17e-69f3-41d4-b11f-a48c3a846c63" />
+<img alt="second_example_highres.7_cut_out" src="https://github.com/user-attachments/assets/be42e022-1a26-4cfa-9156-6f8990242fd6" /><br>
+<img alt="second_example_highres.8_cut_out" src="https://github.com/user-attachments/assets/22ab39b3-8de6-47cb-a505-a998014d9f60" />
+
 <br>
 
 Perfect! that's what we wanted!
@@ -502,7 +503,7 @@ For that purpose (and many other purposes) a feature called Lists exists.
 Basically, you define a list of names, and then use it in a region using a `--list` flag (or `-l` for short)
 
 Lets imagine we have an atlas like this:<br>
-<img src="for_readme/apples_highres.png"><br>
+<img alt="apples_highres" src="https://github.com/user-attachments/assets/94d425cb-f038-44a3-a0a2-0bbf9b7e4a4b" /><br>
 An 4x1 atlas filled with different kinds of apples.<br>
 
 Lets say, we have a regular apple, a small apple, a big one, and a squished one.
@@ -538,10 +539,10 @@ And write the rest of the config:
     export: textures/apple_slices/
 
 Which produces these tiles, named `apple_regular`, `apple_small`, `apple_big` and `apple_squished` accordingly:<br>
-<img src="for_readme/apple_regular.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_small.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_big.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_squished.png"><br>
+<img alt="apple_regular" src="https://github.com/user-attachments/assets/ba4b5000-dfdd-46c9-87fd-5ba6ea9b9b4a" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_small" src="https://github.com/user-attachments/assets/9e49d2a1-4501-4707-8aac-927c2e309c0a" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_big" src="https://github.com/user-attachments/assets/50030675-dc13-47dc-907d-0bfd5d013f46" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_squished" src="https://github.com/user-attachments/assets/f71ee035-dc36-43c3-a830-6d171f47e95e" /><br>
 <br>
 (Using the separator bars just so it's easier to see separate tiles)
 
@@ -571,14 +572,14 @@ And the config looks like this:<br>
     export: textures/fruit_slices/
 
 Which resulted into these tiles:<br>
-<img src="for_readme/apple_regular.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_small.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_big.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_squished.png"><br>
+<img alt="apple_regular" src="https://github.com/user-attachments/assets/ba4b5000-dfdd-46c9-87fd-5ba6ea9b9b4a" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_small" src="https://github.com/user-attachments/assets/9e49d2a1-4501-4707-8aac-927c2e309c0a" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_big" src="https://github.com/user-attachments/assets/50030675-dc13-47dc-907d-0bfd5d013f46" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_squished" src="https://github.com/user-attachments/assets/f71ee035-dc36-43c3-a830-6d171f47e95e" /><br>
 <br>
-<img src="for_readme/pear_regular.png"> <img src="for_readme/separator.png">
-<img src="for_readme/pear_small.png"> <img src="for_readme/separator.png">
-<img src="for_readme/pear_big.png"> <img src="for_readme/separator.png">
+<img src="for_readme/pear_regular.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img src="for_readme/pear_small.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img src="for_readme/pear_big.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
 <img src="for_readme/pear_squished.png"><br>
 <br>
 
@@ -652,14 +653,14 @@ The combined `--list fruit_shapes` and `--list fruits` would produce variation s
 (Note how we used `_` as a name, since a single underscore is interpreted as "blank", aka empty string)<br>
 
 The resulting tiles look like, this, just like before:<br>
-<img src="for_readme/apple_regular.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_small.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_big.png"> <img src="for_readme/separator.png">
-<img src="for_readme/apple_squished.png"> <br>
+<img alt="apple_regular" src="https://github.com/user-attachments/assets/ba4b5000-dfdd-46c9-87fd-5ba6ea9b9b4a" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_small" src="https://github.com/user-attachments/assets/9e49d2a1-4501-4707-8aac-927c2e309c0a" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_big" src="https://github.com/user-attachments/assets/50030675-dc13-47dc-907d-0bfd5d013f46" /> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img alt="apple_squished" src="https://github.com/user-attachments/assets/f71ee035-dc36-43c3-a830-6d171f47e95e" /> <br>
 <br>
-<img src="for_readme/pear_regular.png"> <img src="for_readme/separator.png">
-<img src="for_readme/pear_small.png"> <img src="for_readme/separator.png">
-<img src="for_readme/pear_big.png"> <img src="for_readme/separator.png">
+<img src="for_readme/pear_regular.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img src="for_readme/pear_small.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img src="for_readme/pear_big.png"> <img alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
 <img src="for_readme/pear_squished.png"><br>
 <br>
 
@@ -833,12 +834,17 @@ And now, lets try it, using the
     > sew stitching_the_fruit_slices_back
 
 command, which produced the following atlas:<br>
-<img src="for_readme/fruits_highres.resewn_back.png"><br>
+<img alt="fruits_highres.resewn_back" src="https://github.com/user-attachments/assets/a2d9c181-3556-41fe-b958-49904a2fb8e2" /><br>
 
 Neat! it works!
 
 But, lets now imagine we want 
 
+
+I am going to murder somebody rn
+moving all of the sh\*t on a "github wiki"
+the idea is super cool, but how you add content is f\*cking atrocious in every way.
+fire whoever the actual hell came up with it.
 
 # ⚠ DEPENDENCIES!!!
 **It won't run right out of the box, as you need to install `pillow` module for Python (and obviously Python itself (NOT 3.14 or later, it doesn't work on it, it was tested and written on 3.13.0 so this is the recommended Python version))**<br>
@@ -860,3 +866,92 @@ So, what I did is that I made a script that will do the slicing and stitching pa
 <br>
 
 #### **TL;DR**: me want not horrid bulk texture modification.
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="128" height="128" alt="apple_big" src="https://github.com/user-attachments/assets/50030675-dc13-47dc-907d-0bfd5d013f46" />
+<img width="128" height="128" alt="apple_regular" src="https://github.com/user-attachments/assets/ba4b5000-dfdd-46c9-87fd-5ba6ea9b9b4a" />
+<img width="128" height="128" alt="apple_small" src="https://github.com/user-attachments/assets/9e49d2a1-4501-4707-8aac-927c2e309c0a" />
+<img width="128" height="128" alt="apple_squished" src="https://github.com/user-attachments/assets/f71ee035-dc36-43c3-a830-6d171f47e95e" />
+<img width="512" height="128" alt="apples_highres" src="https://github.com/user-attachments/assets/94d425cb-f038-44a3-a0a2-0bbf9b7e4a4b" />
+<img width="128" height="128" alt="example_highres 0_cut_out" src="https://github.com/user-attachments/assets/25187723-04a5-4436-836c-8374ade71ce8" />
+<img width="128" height="128" alt="example_highres 1_cut_out" src="https://github.com/user-attachments/assets/7d7ac4d8-ef25-4c03-ad3f-fab8fd3444c3" />
+<img width="128" height="128" alt="example_highres 2_cut_out" src="https://github.com/user-attachments/assets/bfde8b97-b1d9-45cd-87fd-2ca95d422255" />
+<img width="128" height="128" alt="example_highres 3_cut_out" src="https://github.com/user-attachments/assets/b0c71a6a-cdc8-43c1-a8d7-c2bbbfa0b978" />
+<img width="128" height="128" alt="example_highres 4_cut_out" src="https://github.com/user-attachments/assets/a2c05afe-dfad-41fe-8ced-8beeed60aa23" />
+<img width="128" height="128" alt="example_highres 5_cut_out" src="https://github.com/user-attachments/assets/eec236f5-3b1a-4c1d-a3f7-203bcac10232" />
+<img width="512" height="512" alt="example_highres 5_selected" src="https://github.com/user-attachments/assets/8b2589d8-4102-4851-a46b-d512175b0a8d" />
+<img width="512" height="512" alt="example_highres 5_to_10_selected" src="https://github.com/user-attachments/assets/10cd1e35-30e9-4817-85f8-2fc35f95fa99" />
+<img width="512" height="512" alt="example_highres 5_to_10_selected_restricted" src="https://github.com/user-attachments/assets/afe8cdc1-f26b-49bd-8e2a-6d0a6f7c0b43" />
+<img width="512" height="512" alt="example_highres 5_to_10_selected_restricted_horizontal_blue_numbered" src="https://github.com/user-attachments/assets/879fc329-a1a0-4544-8e2d-593ec568e51c" />
+<img width="512" height="512" alt="example_highres 5_to_10_selected_restricted_vertical_blue_numbered" src="https://github.com/user-attachments/assets/73182786-ef24-413a-9836-facc30078f74" />
+<img width="512" height="512" alt="example_highres 5_to_10_selected_vertical_blue_numbered" src="https://github.com/user-attachments/assets/6d41775d-d19d-47ac-8164-58535974df86" />
+<img width="128" height="128" alt="example_highres 6_cut_out" src="https://github.com/user-attachments/assets/3e5a9600-b443-434d-99b4-79b5c389e72e" />
+<img width="128" height="128" alt="example_highres 7_cut_out" src="https://github.com/user-attachments/assets/5861b35c-891c-4c3f-8885-5978bfb2c2d0" />
+<img width="128" height="128" alt="example_highres 8_cut_out" src="https://github.com/user-attachments/assets/b1a2a9ef-0346-41a0-9d15-549584c9aff5" />
+<img width="512" height="512" alt="example_highres 8_to_end_selected_blue_numbered" src="https://github.com/user-attachments/assets/d1b240b1-4096-43b6-b661-8b9dd280a398" />
+<img width="128" height="128" alt="example_highres 9_cut_out" src="https://github.com/user-attachments/assets/47be3cbc-f0b5-456d-9431-39019ac2777c" />
+<img width="128" height="128" alt="example_highres 10_cut_out" src="https://github.com/user-attachments/assets/c1e59046-bd76-49f7-8a6d-a95d248ae470" />
+<img width="128" height="128" alt="example_highres 11_cut_out" src="https://github.com/user-attachments/assets/36053639-826e-4c8d-b817-99297f373426" />
+<img width="128" height="128" alt="example_highres 12_cut_out" src="https://github.com/user-attachments/assets/03faf334-28fb-4413-9708-9bebf0555c1e" />
+<img width="128" height="128" alt="example_highres 13_cut_out" src="https://github.com/user-attachments/assets/a7354804-43e2-4705-95fc-631d1d5c368f" />
+<img width="128" height="128" alt="example_highres 14_cut_out" src="https://github.com/user-attachments/assets/dad3327a-c055-4469-b662-61471cefb562" />
+<img width="128" height="128" alt="example_highres 15_cut_out" src="https://github.com/user-attachments/assets/cdd95275-343a-419f-a6fd-1575d835439c" />
+<img width="512" height="512" alt="example_highres" src="https://github.com/user-attachments/assets/64428520-355d-4f2f-ba8c-78830588619c" />
+<img width="512" height="512" alt="example_highres start_to_end_selected_blue_numbered" src="https://github.com/user-attachments/assets/432ff589-86e2-4ccf-9924-784a9d848e14" />
+<img width="512" height="256" alt="fruits_highres" src="https://github.com/user-attachments/assets/c25abcbd-0dd2-4199-a326-7e03c04da228" />
+<img width="128" height="128" alt="pear_big" src="https://github.com/user-attachments/assets/e44d273c-a500-48cf-b3ec-ea0e806c89b2" />
+<img width="128" height="128" alt="pear_regular" src="https://github.com/user-attachments/assets/4885f439-6361-4257-aab8-1049f5fd362e" />
+<img width="128" height="128" alt="pear_small" src="https://github.com/user-attachments/assets/ce4eeb28-18a4-49e6-8a6e-498bdb20b609" />
+<img width="128" height="128" alt="pear_squished" src="https://github.com/user-attachments/assets/6da56221-9dd2-4c31-9dfd-29f2d16d1277" />
+<img width="128" height="128" alt="second_example_highres 0_cut_out" src="https://github.com/user-attachments/assets/c770e1ec-c745-4dc8-acf2-30f8832d8dfa" />
+<img width="128" height="128" alt="second_example_highres 1_cut_out" src="https://github.com/user-attachments/assets/4696ca02-1a59-4b6d-8fb3-f5d11fc14104" />
+<img width="128" height="128" alt="second_example_highres 2_cut_out" src="https://github.com/user-attachments/assets/700cdccc-8c29-45e0-8e20-e1d71ac2907a" />
+<img width="128" height="128" alt="second_example_highres 3_cut_out" src="https://github.com/user-attachments/assets/6a15e3fa-1aaa-425e-9897-b890d85a692e" />
+<img width="128" height="256" alt="second_example_highres 4_cut_out" src="https://github.com/user-attachments/assets/fa8bc3ec-1dbd-4094-a6a1-cc3f3c83a3e7" />
+<img width="128" height="256" alt="second_example_highres 5_cut_out" src="https://github.com/user-attachments/assets/c78ece2f-bfd6-4d24-a1bc-616d59fa665f" />
+<img width="256" height="128" alt="second_example_highres 6_cut_out" src="https://github.com/user-attachments/assets/d598a17e-69f3-41d4-b11f-a48c3a846c63" />
+<img width="256" height="128" alt="second_example_highres 7_cut_out" src="https://github.com/user-attachments/assets/be42e022-1a26-4cfa-9156-6f8990242fd6" />
+<img width="256" height="256" alt="second_example_highres 8_cut_out" src="https://github.com/user-attachments/assets/22ab39b3-8de6-47cb-a505-a998014d9f60" />
+<img width="512" height="512" alt="second_example_highres" src="https://github.com/user-attachments/assets/e428e87f-053e-45ab-a2e1-a1202f25ce4f" />
+<img width="8" height="128" alt="separator" src="https://github.com/user-attachments/assets/ab58baa4-03ce-4f4d-9e96-600f24d6129f" />
+<img width="512" height="512" alt="example_highres start_to_7_selected_blue_numbered" src="https://github.com/user-attachments/assets/eeb7d60d-3777-47a3-9029-fe1655d6eb27" />
+<img width="512" height="512" alt="example_highres 0_to_3_and_8_to_11_selected_blue_numbered" src="https://github.com/user-attachments/assets/0df1d0f6-10f2-4dca-9c86-d72194250d02" />
+
+<img width="512" height="256" alt="fruits_highres resewn_back" src="https://github.com/user-attachments/assets/a2d9c181-3556-41fe-b958-49904a2fb8e2" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
